@@ -1,0 +1,8 @@
+
+= References
+
+https://docs.asciidoctor.org/epub3-converter/latest/
+
+https://roelofjanelsinga.com/articles/write-an-e-book-with-code-asciidoc/
+
+https://docs.asciidoctor.org/pdf-converter/latest/title-page/
